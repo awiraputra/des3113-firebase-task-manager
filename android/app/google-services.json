@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "151393734322",
+    "project_id": "my-fb-project-abb7b",
+    "storage_bucket": "my-fb-project-abb7b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:151393734322:android:5b096bfd7aae63fa7a03ab",
+        "android_client_info": {
+          "package_name": "com.example.my_fb_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAxyb6FZctS5rY-NU35XAZ7Sr_aZC4HsI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:151393734322:android:0347a912216c95957a03ab",
+        "android_client_info": {
+          "package_name": "com.example.test_auth2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAxyb6FZctS5rY-NU35XAZ7Sr_aZC4HsI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:151393734322:android:89c0a6f54ac42df77a03ab",
+        "android_client_info": {
+          "package_name": "com.example.testgroupc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAxyb6FZctS5rY-NU35XAZ7Sr_aZC4HsI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
